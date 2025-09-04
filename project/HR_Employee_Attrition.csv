@@ -1,0 +1,11 @@
+Age,Department,Gender,MonthlyIncome,JobRole,YearsAtCompany,OverTime,Attrition
+41,Sales,Male,5993,Sales Executive,8,Yes,Yes
+49,Research & Development,Female,5130,Research Scientist,10,No,No
+37,Research & Development,Male,2090,Laboratory Technician,7,Yes,Yes
+33,Research & Development,Female,2909,Research Scientist,8,Yes,No
+27,Research & Development,Male,3468,Laboratory Technician,2,No,Yes
+32,Research & Development,Female,3068,Research Scientist,5,No,No
+59,Research & Development,Female,2670,Laboratory Technician,9,No,No
+30,Research & Development,Male,2693,Laboratory Technician,4,Yes,Yes
+38,Research & Development,Female,9526,Manager,10,No,No
+36,Sales,Male,5237,Sales Executive,6,Yes,Yes
